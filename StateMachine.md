@@ -67,3 +67,6 @@ Speak the next queued speech response and play closing sound.
 Handle errors by transitioning to ERROR state, playing error sound, and returning to LISTENING.
 
 
+Below you can see an FSM diagram of how the system functions
+
+   ![alt text](https://github.com/Nemesis533/Local_LLHAMA/blob/main/FSM_diagram_0.png)
