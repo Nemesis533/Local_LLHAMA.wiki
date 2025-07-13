@@ -39,11 +39,7 @@ Validates that process info is accessible without raising exceptions.
 
 - `proc`: A psutil.Process instance.
 
-## Function `_start_log_listener`
-
-**Description:**
-
-Starts a background thread that listens for log messages from the queue.
+## Function `_log_listener`
 
 
 ## Function `run`
@@ -79,12 +75,5 @@ Saves incoming settings JSON to a file.
 **Description:**
 
 Checks if a process named 'local_llm' is currently running.
-
-
-## Function `view_stdout`
-
-**Description:**
-
-Returns current contents of the stdout log buffer.
 
 
