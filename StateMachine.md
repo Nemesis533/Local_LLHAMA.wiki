@@ -12,6 +12,13 @@ Initialize the state machine, threads, queues, and component instances.
 - `device`: The computation device (e.g., "cuda" or "cpu").
 - `ha_client`: The Home Assistant client interface.
 
+## Function `stop`
+
+**Description:**
+
+Cleanly stop all background threads and prepare for shutdown or reset.
+
+
 ## Function `command_worker`
 
 **Description:**
@@ -67,6 +74,3 @@ Speak the next queued speech response and play closing sound.
 Handle errors by transitioning to ERROR state, playing error sound, and returning to LISTENING.
 
 
-Below you can see an FSM diagram of how the system functions
-
-   ![alt text](https://github.com/Nemesis533/Local_LLHAMA/blob/main/FSM_diagram_0.png)
