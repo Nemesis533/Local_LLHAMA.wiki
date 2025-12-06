@@ -53,4 +53,5 @@ Send message to Ollama for processing.
 - `top_p`: Nucleus sampling parameter.
 - `max_tokens`: Maximum tokens to generate.
 - `message_type`: Either "command" for command parsing or "response" for processing function results.
+- `from_chat`: Whether this command originates from chat (tracked for response processing).
 

@@ -21,6 +21,7 @@
 - `description:`: Optional description
 - `repeat_pattern:`: 'none', 'daily', 'weekly', 'monthly', 'yearly'
 - `notification_minutes:`: Minutes before to notify (0 = at time)
+- `user_id:`: User ID for per-user calendars (None for voice-created generic entries)
 
 ## Function `add_appointment`
 
@@ -30,6 +31,7 @@
 - `due_datetime:`: When the appointment is scheduled
 - `description:`: Optional description
 - `notification_minutes:`: Minutes before to notify (default 15)
+- `user_id:`: User ID for per-user calendars (None for voice-created generic entries)
 
 ## Function `add_alarm`
 
@@ -38,6 +40,7 @@
 - `title:`: Title/label for the alarm
 - `due_datetime:`: When the alarm should go off
 - `repeat_pattern:`: 'none', 'daily', 'weekly'
+- `user_id:`: User ID for per-user calendars (None for voice-created generic entries)
 
 ## Function `_add_event`
 
@@ -55,6 +58,7 @@
 - `event_type:`: Filter by type ('reminder', 'appointment', 'alarm') or None for all
 - `days:`: Number of days to look ahead
 - `include_completed:`: Include completed events
+- `user_id:`: Filter by user ID (None = all events including generic voice-created ones)
 
 ## Function `get_event_by_id`
 

@@ -11,6 +11,7 @@ Initialize the state machine, threads, queues, and component instances.
 - `command_llm`: The LLM instance used for command parsing.
 - `device`: The computation device (e.g., "cuda" or "cpu").
 - `ha_client`: The Home Assistant client interface.
+- `chat_message_queue`: Queue for WebUI chat messages (bypasses state machine).
 - `system_controller`: Reference to the system controller for restart coordination.
 
 ## Function `_start_worker_threads`

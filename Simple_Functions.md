@@ -52,6 +52,19 @@ Fetch a summary of the latest global news related to a query.
 
 - `query`: Search term string.
 
+## Function `_format_weather_response`
+
+**Description:**
+
+Format a consistent weather response message.
+
+**Parameters:**
+
+- `location`: Location name or description.
+- `temperature`: Temperature value.
+- `condition`: Optional weather condition description.
+- `wind_speed`: Optional wind speed value.
+
 ## Function `home_weather`
 
 **Description:**

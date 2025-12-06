@@ -15,3 +15,6 @@
 ## Function `check_auth`
 
 
+## Function `change_password_required_page`
+
+

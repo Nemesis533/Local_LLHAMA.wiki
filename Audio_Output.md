@@ -46,6 +46,9 @@ Set the global playback volume and update currently playing sounds.
 
 - `volume`: Volume level between 0.0 and 1.0.
 
+## Function `preprocess_text`
+
+
 ## Function `select_voice_by_lang`
 
 
