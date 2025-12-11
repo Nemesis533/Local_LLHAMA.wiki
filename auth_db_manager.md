@@ -4,13 +4,7 @@
 
 **Parameters:**
 
-- `db_path:`: Path to SQLite database file. If None, uses default location.
-
-## Function `_get_connection`
-
-
-## Function `_init_database`
-
+- `pg_client:`: PostgreSQL_Client instance. If None, creates new one.
 
 ## Function `get_user_by_username`
 
@@ -50,7 +44,6 @@
 - `username:`: Username for new user.
 - `password:`: Password (will be hashed).
 - `is_admin:`: Whether user has admin privileges.
-- `can_access_dashboard:`: Whether user can access dashboard.
 - `can_access_chat:`: Whether user can access chat.
 - `must_change_password:`: Whether user must change password on next login.
 
@@ -60,7 +53,6 @@
 
 - `username:`: Username to update.
 - `is_admin:`: Admin status (None to skip).
-- `can_access_dashboard:`: Dashboard access (None to skip).
 - `can_access_chat:`: Chat access (None to skip).
 - `is_active:`: Active status (None to skip).
 

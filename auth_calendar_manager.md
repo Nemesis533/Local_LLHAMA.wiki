@@ -4,46 +4,35 @@
 
 **Parameters:**
 
-- `db_path:`: Path to SQLite database file. If None, uses default location.
+- `pg_client:`: PostgreSQL_Client instance. If None, creates new one.
 
-## Function `_get_connection`
-
-
-## Function `_init_database`
-
-
-## Function `add_reminder`
+## Function `add_event`
 
 **Parameters:**
 
-- `title:`: Title of the reminder
-- `due_datetime:`: When the reminder is due (ISO format or natural language)
+- `event_type:`: Type of event - 'reminder', 'appointment', or 'alarm'
+- `title:`: Title of the event
+- `due_datetime:`: When the event is due (ISO format or natural language)
 - `description:`: Optional description
 - `repeat_pattern:`: 'none', 'daily', 'weekly', 'monthly', 'yearly'
-- `notification_minutes:`: Minutes before to notify (0 = at time)
-- `user_id:`: User ID for per-user calendars (None for voice-created generic entries)
-
-## Function `add_appointment`
-
-**Parameters:**
-
-- `title:`: Title of the appointment
-- `due_datetime:`: When the appointment is scheduled
-- `description:`: Optional description
-- `notification_minutes:`: Minutes before to notify (default 15)
-- `user_id:`: User ID for per-user calendars (None for voice-created generic entries)
-
-## Function `add_alarm`
-
-**Parameters:**
-
-- `title:`: Title/label for the alarm
-- `due_datetime:`: When the alarm should go off
-- `repeat_pattern:`: 'none', 'daily', 'weekly'
+- `notification_minutes:`: Minutes before to notify (None = use defaults)
 - `user_id:`: User ID for per-user calendars (None for voice-created generic entries)
 
 ## Function `_add_event`
 
+**Description:**
+
+Internal method to add any type of event.
+
+**Parameters:**
+
+- `event_type`: Type of event (reminder, alarm, etc.)
+- `title`: Event title/label
+- `due_datetime`: Event datetime string
+- `description`: Event description
+- `repeat_pattern`: Repeat pattern ('none', 'daily', 'weekly')
+- `notification_minutes`: Minutes before to notify
+- `user_id`: User ID for per-user events
 
 ## Function `_parse_datetime`
 
@@ -62,6 +51,13 @@
 
 ## Function `get_event_by_id`
 
+**Description:**
+
+Get a specific event by ID.
+
+**Parameters:**
+
+- `event_id`: Event ID to retrieve
 
 ## Function `search_events`
 

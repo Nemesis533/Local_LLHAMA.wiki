@@ -2,11 +2,12 @@
 
 ## Function `is_system_ready`
 
+**Description:**
+
+Check if the system controller is ready.
+
 
 ## Function `index`
-
-
-## Function `dashboard`
 
 
 ## Function `chat`

@@ -10,4 +10,12 @@
 
 ## Function `process_command_result`
 
+**Description:**
+
+Process command execution results and prepare response.
+
+**Parameters:**
+
+- `command_result`: Result dictionary from command execution
+- `language`: Language code for response generation
 

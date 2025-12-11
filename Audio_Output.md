@@ -46,9 +46,28 @@ Set the global playback volume and update currently playing sounds.
 
 - `volume`: Volume level between 0.0 and 1.0.
 
+## Function `__init__`
+
+**Description:**
+
+Initialize TextToSpeech with configurable language-to-model mappings.
+
+**Parameters:**
+
+- `voice_dir`: Directory containing .onnx voice model files.
+- `language_models`: Dictionary mapping language codes to model filenames (e.g., {'en': 'en_US-amy-medium.onnx'}).
+
 ## Function `preprocess_text`
+
+**Description:**
+
+Preprocess text for better TTS pronunciation.
 
 
 ## Function `select_voice_by_lang`
+
+**Description:**
+
+Select and load a voice for the specified language with caching and error handling.
 
 

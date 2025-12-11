@@ -4,7 +4,7 @@
 
 **Parameters:**
 
-- `db_path:`: Path to SQLite database file. If None, uses default location.
+- `pg_client:`: PostgreSQL_Client instance. If None, DatabaseManager creates new one.
 
 ## Function `verify_credentials`
 

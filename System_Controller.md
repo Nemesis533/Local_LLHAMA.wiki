@@ -21,9 +21,6 @@
 ## Function `setup_audio`
 
 
-## Function `unload_model`
-
-
 ## Function `start_system`
 
 

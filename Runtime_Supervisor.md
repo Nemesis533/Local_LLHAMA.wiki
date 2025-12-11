@@ -3,7 +3,7 @@
 ## Function `resolve_base_path`
 
 
-## Function `start_local_web_service_process`
+## Function `start_web_service`
 
 
 ## Function `log_duration`

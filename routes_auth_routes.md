@@ -2,11 +2,19 @@
 
 ## Function `get_auth_manager`
 
+**Description:**
+
+Get AuthManager instance from Flask app context.
+
 
 ## Function `login`
 
 
 ## Function `logout`
+
+**Description:**
+
+Handle logout requests.
 
 
 ## Function `change_password`
