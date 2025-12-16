@@ -16,6 +16,8 @@
 
 - `allow_internet_searches`: Enable internet searches in simple functions
 - `pg_client`: PostgreSQL client for simple functions
+- `ha_client`: HomeAssistantClient instance for ollama config
+- `settings_loader`: SettingLoaderClass instance for web search config
 
 ## Function `fetch_domain_actions`
 
